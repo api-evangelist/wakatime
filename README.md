@@ -1,4 +1,4 @@
-# WakaTime (wakatime)
+# WakaTime
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,182 +66,228 @@
 
 WakaTime is an automated time-tracking and productivity analytics service for software developers. IDE plugins (VS Code, JetBrains, Vim, Emacs, Sublime, Xcode, Visual Studio, Eclipse, and many more) send heartbeats describing the file, project, language, branch, and editor a developer is working in, and the WakaTime API v1 aggregates that data into dashboards, summaries, stats, goals, leaderboards, and team/organization dashboards. WakaTime also offers private leaderboards, code-time-on-commit enrichment for GitHub/GitLab/Bitbucket, embeddable charts, and a full data export.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/wakatime/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/wakatime/refs/heads/main/apis.yml)
+**Areas:** Developer Productivity · Developer Tools · Time Tracking · Coding Analytics · Leaderboards · IDE Plugins · Open Source · Public APIs
 
-## Tags
+## WakaTime on APIs.io
 
-- Developer Productivity
-- Developer Tools
-- Time Tracking
-- Coding Analytics
-- Leaderboards
-- IDE Plugins
-- Open Source
-- Public APIs
+Everything profiled for WakaTime is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wakatime/](https://apis.io/providers/wakatime/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (20)
 
-- **Created:** 2026-05-28
-- **Modified:** 2026-05-30
+- [WakaTime Commits API](https://apis.io/apis/wakatime/wakatime-commits-api/) — Per-project commits enriched with coding time.
+- [WakaTime Custom Rules API](https://apis.io/apis/wakatime/wakatime-custom-rules-api/) — User and organization custom-rule definitions for time attribution.
+- [WakaTime Data Dumps API](https://apis.io/apis/wakatime/wakatime-data-dumps-api/) — Full data exports.
+- [WakaTime Durations API](https://apis.io/apis/wakatime/wakatime-durations-api/) — Continuous time-on-task spans derived from heartbeats.
+- [WakaTime Editors API](https://apis.io/apis/wakatime/wakatime-editors-api/) — Available editor plugins and versions.
+- [WakaTime External Durations API](https://apis.io/apis/wakatime/wakatime-external-durations-api/) — Non-IDE activity durations created via the API.
+- [WakaTime Goals API](https://apis.io/apis/wakatime/wakatime-goals-api/) — User coding goals and their progress.
+- [WakaTime Heartbeats API](https://apis.io/apis/wakatime/wakatime-heartbeats-api/) — Coding-activity pings sent by editor plugins.
+- [WakaTime Insights API](https://apis.io/apis/wakatime/wakatime-insights-api/) — Curated analytics views (weekdays, days, projects, languages, editors, machines, operating systems, AI days, best day, daily average).
+- [WakaTime Languages API](https://apis.io/apis/wakatime/wakatime-languages-api/) — Programming languages.
+- [WakaTime Leaderboards API](https://apis.io/apis/wakatime/wakatime-leaderboards-api/) — Public and private leaderboard rankings.
+- [WakaTime Machines API](https://apis.io/apis/wakatime/wakatime-machines-api/) — Devices that have sent heartbeats.
+- [WakaTime Meta API](https://apis.io/apis/wakatime/wakatime-meta-api/) — WakaTime infrastructure metadata.
+- [WakaTime Organizations API](https://apis.io/apis/wakatime/wakatime-organizations-api/) — Team/organization dashboards and member analytics.
+- [WakaTime Projects API](https://apis.io/apis/wakatime/wakatime-projects-api/) — Projects the authenticated user has logged time against.
+- [WakaTime Stats API](https://apis.io/apis/wakatime/wakatime-stats-api/) — User-wide statistics over preset and custom ranges.
+- [WakaTime Status Bar API](https://apis.io/apis/wakatime/wakatime-status-bar-api/) — Cached today-only stats for status-bar displays.
+- [WakaTime Summaries API](https://apis.io/apis/wakatime/wakatime-summaries-api/) — Daily aggregations of coding activity by project, language, editor, OS, machine, branch, and category.
+- [WakaTime User Agents API](https://apis.io/apis/wakatime/wakatime-user-agents-api/) — Editor + OS user-agent inventory.
+- [WakaTime Users API](https://apis.io/apis/wakatime/wakatime-users-api/) — Authenticated user profile and public user lookups.
 
-## APIs
+### Published properties
 
-### WakaTime API v1
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-The WakaTime API v1 is a REST API for sending coding heartbeats and reading coding-activity analytics derived from those heartbeats. The API exposes user profiles, heartbeats (single, bulk, and bulk-delete), durations, summaries, stats (last_7_days, last_30_days, last_6_months, last_year, all_time), insights (by language, project, editor, OS, weekday, day, AI day), projects, per-project commits, goals, custom rules (personal and org-level), editor and machine inventories, programming languages, leaders (public and private), status bar summaries, data dumps, external durations (for non-IDE activity), org dashboards and member-level dashboards, and infrastructure meta information. Authentication is via OAuth 2.0 (authorize / token / revoke) with scopes such as read_summaries, read_stats, read_goals, read_heartbeats, write_heartbeats, read_orgs, write_orgs, and email, or via API Key (HTTP Basic auth or ?api_key=) for personal use. The default rate limit is fewer than 10 requests per second on average over any 5-minute window.
+#### Arazzo workflows (10)
 
-- **Human URL:** [https://wakatime.com/developers](https://wakatime.com/developers)
-- **Base URL:** `https://wakatime.com/api/v1/`
+Multi-step workflows that chain operations into a business task.
 
-#### Tags
+- [WakaTime Daily Activity Audit](https://apis.io/arazzos/wakatime/wakatime-daily-activity-audit-workflow/)
+- [WakaTime Data Dump Export](https://apis.io/arazzos/wakatime/wakatime-data-dump-export-workflow/)
+- [WakaTime Goals Review](https://apis.io/arazzos/wakatime/wakatime-goals-review-workflow/)
+- [WakaTime Leaderboard To User](https://apis.io/arazzos/wakatime/wakatime-leaderboard-to-user-workflow/)
+- [WakaTime Private Leaderboard Rankings](https://apis.io/arazzos/wakatime/wakatime-private-leaderboard-rankings-workflow/)
+- [WakaTime Project Deep Dive](https://apis.io/arazzos/wakatime/wakatime-project-deep-dive-workflow/)
+- [WakaTime Send Heartbeat And Verify](https://apis.io/arazzos/wakatime/wakatime-send-heartbeat-and-verify-workflow/)
+- [WakaTime Stats Range Comparison](https://apis.io/arazzos/wakatime/wakatime-stats-range-comparison-workflow/)
+- [WakaTime Summaries To Durations Drilldown](https://apis.io/arazzos/wakatime/wakatime-summaries-to-durations-workflow/)
+- [WakaTime User Profile Overview](https://apis.io/arazzos/wakatime/wakatime-user-profile-overview-workflow/)
 
-- Time Tracking
-- Coding Analytics
-- Heartbeats
-- Summaries
-- Stats
-- Goals
-- Leaderboards
-- Org Dashboards
-- OAuth 2.0
+#### Agentic access (1)
 
-#### Properties
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Documentation](https://wakatime.com/developers)
-- [OpenAPI](openapi/wakatime-api-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/wakatime-api-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/wakatime-api-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Sign Up](https://wakatime.com/signup)
-- [Authentication](https://wakatime.com/developers#authentication)
-- [O Auth](https://wakatime.com/developers#authentication)
-- [A P I Keys](https://wakatime.com/api-key)
-- [Rate Limits](https://wakatime.com/developers#rate_limits)
-- [Changelog](https://wakatime.com/changelog)
-- [Status](https://wakatime.com/status)
-- [Embeddable](https://wakatime.com/share)
-- [Data Export](https://wakatime.com/settings/account)
-- [Webhooks](https://wakatime.com/settings/webhooks)
-- [JSON Schema](json-schema/wakatime-heartbeat-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/wakatime-summary-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/wakatime-user-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/wakatime-heartbeat-structure.json)
-- [JSON-LD](json-ld/wakatime-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Spectral Rules](rules/wakatime-rules.yml)
-- [Vocabulary](vocabulary/wakatime-vocabulary.yml)
-- [Plans](plans/wakatime-plans-pricing.yml)
-- [Rate Limits Policy](rate-limits/wakatime-rate-limits.yml)
-- [Fin Ops](finops/wakatime-finops.yml)
-- [SDK](https://github.com/wakatime/wakatime-cli)
-- [C L I](https://github.com/wakatime/wakatime-cli)
-- [Integrations](https://wakatime.com/integrations)
-- [Embeddables](https://wakatime.com/share)
+- [Wakatime Agentic Access](https://apis.io/agentic-access/wakatime/wakatime-agentic-access/)
 
-## Common Properties
+#### JSON Schema (3)
 
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [Plans](plans/wakatime-plans-pricing.yml)
-- [Rate Limits](rate-limits/wakatime-rate-limits.yml)
-- [Fin Ops](finops/wakatime-finops.yml)
-- [Vocabulary](vocabulary/wakatime-vocabulary.yml)
-- [Spectral Rules](rules/wakatime-rules.yml)
-- [J S O N L D Context](json-ld/wakatime-context.jsonld)
-- [Examples](examples/)
+The data models the API reads and writes.
+
+- [Heartbeat](https://apis.io/schemas/wakatime/wakatime-heartbeat/)
+- [SummaryDay](https://apis.io/schemas/wakatime/wakatime-summary/)
+- [User](https://apis.io/schemas/wakatime/wakatime-user/)
+
+#### JSON Structure (1)
+
+Data models expressed in JSON Structure.
+
+- [Wakatime Heartbeat Structure](https://apis.io/json-structure/wakatime/wakatime-heartbeat-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Wakatime Context](https://apis.io/jsonld/wakatime/wakatime-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [WakaTime Vocabulary](https://apis.io/vocabularies/wakatime/wakatime-vocabulary/)
+
+#### Examples (4)
+
+Example requests and responses.
+
+- [Wakatime Create Heartbeat Example](https://apis.io/examples/wakatime/wakatime-create-heartbeat-example/)
+- [Wakatime Get Stats Last 7 Days Example](https://apis.io/examples/wakatime/wakatime-get-stats-last-7-days-example/)
+- [Wakatime List Leaders Example](https://apis.io/examples/wakatime/wakatime-list-leaders-example/)
+- [Wakatime List Summaries Example](https://apis.io/examples/wakatime/wakatime-list-summaries-example/)
+
+#### Collections (22)
+
+Postman and Open Collection request collections.
+
+- [WakaTime API](https://apis.io/collections/wakatime/open-wakatime-api-v1/)
+- [WakaTime Commits API](https://apis.io/collections/wakatime/open-wakatime-commits-api/)
+- [WakaTime Commits Custom Rules API](https://apis.io/collections/wakatime/open-wakatime-custom-rules-api/)
+- [WakaTime Commits Data Dumps API](https://apis.io/collections/wakatime/open-wakatime-data-dumps-api/)
+- [WakaTime Commits Durations API](https://apis.io/collections/wakatime/open-wakatime-durations-api/)
+- [WakaTime Commits Editors API](https://apis.io/collections/wakatime/open-wakatime-editors-api/)
+- [WakaTime Commits External Durations API](https://apis.io/collections/wakatime/open-wakatime-external-durations-api/)
+- [WakaTime Commits Goals API](https://apis.io/collections/wakatime/open-wakatime-goals-api/)
+- [WakaTime Commits Heartbeats API](https://apis.io/collections/wakatime/open-wakatime-heartbeats-api/)
+- [WakaTime Commits Insights API](https://apis.io/collections/wakatime/open-wakatime-insights-api/)
+- [WakaTime Commits Languages API](https://apis.io/collections/wakatime/open-wakatime-languages-api/)
+- [WakaTime Commits Leaderboards API](https://apis.io/collections/wakatime/open-wakatime-leaderboards-api/)
+- [WakaTime Commits Machines API](https://apis.io/collections/wakatime/open-wakatime-machines-api/)
+- [WakaTime Commits Meta API](https://apis.io/collections/wakatime/open-wakatime-meta-api/)
+- [WakaTime Commits Organizations API](https://apis.io/collections/wakatime/open-wakatime-organizations-api/)
+- [WakaTime Commits Projects API](https://apis.io/collections/wakatime/open-wakatime-projects-api/)
+- [WakaTime Commits Stats API](https://apis.io/collections/wakatime/open-wakatime-stats-api/)
+- [WakaTime Commits Status Bar API](https://apis.io/collections/wakatime/open-wakatime-status-bar-api/)
+- [WakaTime Commits Summaries API](https://apis.io/collections/wakatime/open-wakatime-summaries-api/)
+- [WakaTime Commits User Agents API](https://apis.io/collections/wakatime/open-wakatime-user-agents-api/)
+- [WakaTime Commits Users API](https://apis.io/collections/wakatime/open-wakatime-users-api/)
+- [WakaTime API](https://apis.io/collections/wakatime/postman-wakatime-api-v1/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [WakaTime — jsonschema rules](https://apis.io/rules/wakatime/wakatime-jsonschema-spectral-rules/)
+- [WakaTime API Rules](https://apis.io/rules/wakatime/wakatime-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Wakatime Authentication](https://apis.io/security/wakatime/wakatime-authentication/)
+- [Wakatime Domain Security](https://apis.io/security/wakatime/wakatime-domain-security/)
+- [Wakatime Trust Center](https://apis.io/security/wakatime/wakatime-trust-center/)
+- [Wakatime Vulnerability Disclosure](https://apis.io/security/wakatime/wakatime-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Wakatime Scopes](https://apis.io/scopes/wakatime/wakatime-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Wakatime Plans Pricing](https://apis.io/plans/wakatime/wakatime-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Wakatime Rate Limits](https://apis.io/rate-limits/wakatime/wakatime-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Wakatime Finops](https://apis.io/finops/wakatime/wakatime-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://wakatime.com)
 - [Documentation](https://wakatime.com/developers)
-- [API Reference](https://wakatime.com/developers)
-- [Sign Up](https://wakatime.com/signup)
-- [Login](https://wakatime.com/login)
+- [API reference](https://wakatime.com/developers)
 - [Pricing](https://wakatime.com/pricing)
-- [Blog](https://wakatime.com/blog)
-- [Blog Content](https://github.com/wakatime/wakatime-blog)
-- [Status](https://wakatime.com/status)
-- [Status Repo](https://github.com/wakatime/statuspage)
-- [Changelog](https://wakatime.com/changelog)
 - [Support](https://wakatime.com/help)
-- [Contact Support](https://wakatime.com/contact)
-- [Terms of Service](https://wakatime.com/terms)
-- [Privacy Policy](https://wakatime.com/privacy)
-- [Legal](https://github.com/wakatime/legal)
-- [GitHub Organization](https://github.com/wakatime)
-- [Twitter Account](https://twitter.com/wakatime)
-- [Public APIs Listing](https://github.com/public-apis/public-apis)
-- [Leaderboards](https://wakatime.com/leaders)
-- [Embeddable](https://wakatime.com/share)
-- [Integrations](https://wakatime.com/integrations)
-- [Partner Program](https://wakatime.com/partners)
-- [Affiliates](https://wakatime.com/affiliates)
-- [C L I](https://github.com/wakatime/wakatime-cli)
-- [C L I](https://pypi.org/project/wakatime/)
-- [Tools](https://github.com/wakatime/homebrew-tap)
-- [Tools](https://github.com/wakatime/wakadump)
-- [Tools](https://github.com/wakatime/wakaq)
-- [Tools](https://github.com/wakatime/wakaq-ts)
-- [Tools](https://github.com/wakatime/crackboard.dev)
-- [Tools](https://github.com/wakatime/wakatime.io)
-- [Plugin](https://github.com/wakatime/vscode-wakatime)
-- [Plugin](https://github.com/wakatime/jetbrains-wakatime)
-- [Plugin](https://github.com/wakatime/vim-wakatime)
-- [Plugin](https://github.com/wakatime/vim-wakatime)
-- [Plugin](https://github.com/wakatime/wakatime-mode)
-- [Plugin](https://github.com/wakatime/sublime-wakatime)
-- [Plugin](https://github.com/wakatime/atom-wakatime)
-- [Plugin](https://github.com/wakatime/xcode-wakatime)
-- [Plugin](https://github.com/wakatime/visualstudio-wakatime)
-- [Plugin](https://github.com/wakatime/eclipse-wakatime)
-- [Plugin](https://github.com/wakatime/netbeans-wakatime)
-- [Plugin](https://github.com/wakatime/zed-wakatime)
-- [Plugin](https://github.com/wakatime/notepadpp-wakatime)
-- [Plugin](https://github.com/wakatime/brackets-wakatime)
-- [Plugin](https://github.com/wakatime/textmate-wakatime)
-- [Plugin](https://github.com/wakatime/komodo-wakatime)
-- [Plugin](https://github.com/wakatime/geany-wakatime)
-- [Plugin](https://github.com/wakatime/gedit-wakatime)
-- [Plugin](https://github.com/wakatime/kate-wakatime)
-- [Plugin](https://github.com/wakatime/WakaTime.novaextension)
-- [Plugin](https://github.com/wakatime/micro-wakatime)
-- [Plugin](https://github.com/wakatime/kakoune-wakatime)
-- [Plugin](https://github.com/wakatime/ssms-wakatime)
-- [Plugin](https://github.com/wakatime/office-wakatime)
-- [Plugin](https://github.com/wakatime/delphi-wakatime)
-- [Plugin](https://github.com/wakatime/coda-wakatime)
-- [Plugin](https://github.com/wakatime/c9-wakatime)
-- [Plugin](https://github.com/wakatime/wing-wakatime)
-- [Plugin](https://github.com/wakatime/se_wakatime)
-- [Plugin](https://github.com/wakatime/ida-wakatime-py)
-- [Plugin](https://github.com/wakatime/eric6-wakatime)
-- [Plugin](https://github.com/wakatime/macos-wakatime)
-- [Plugin](https://github.com/wakatime/desktop-wakatime)
-- [Plugin](https://github.com/wakatime/browser-wakatime)
-- [Plugin](https://github.com/wakatime/figma-wakatime)
-- [Plugin](https://github.com/wakatime/sketch-wakatime)
-- [Plugin](https://github.com/wakatime/adobe-xd-wakatime)
-- [Plugin](https://github.com/wakatime/blender-wakatime)
-- [Plugin](https://github.com/wakatime/godot-wakatime)
-- [Plugin](https://github.com/wakatime/wakatime-unity)
-- [Plugin](https://github.com/wakatime/roblox-studio-wakatime)
-- [Plugin](https://github.com/wakatime/obsidian-wakatime)
-- [Plugin](https://github.com/wakatime/jupyterlab-wakatime)
-- [Plugin](https://github.com/wakatime/zotero-wakatime)
-- [Plugin](https://github.com/wakatime/discord-wakatime)
-- [Plugin](https://github.com/wakatime/vencord-wakatime)
-- [Plugin](https://github.com/wakatime/repl-python-wakatime)
-- [Plugin](https://github.com/wakatime/processing-wakatime)
-- [Plugin](https://github.com/wakatime/texstudio-wakatime)
-- [Plugin](https://github.com/wakatime/reclassex-wakatime)
-- [Plugin](https://github.com/wakatime/codex-wakatime)
-- [Plugin](https://github.com/wakatime/claude-code-wakatime)
-- [Plugin](https://github.com/wakatime/camunda-modeler-wakatime-plugin)
-- [Tools](https://github.com/wakatime/wakatime-mobile)
-- [Integrations](https://github.com/wakatime/slack-demo-chat)
-- [Similar A P Is](https://github.com/muety/wakapi)
-- [Similar A P Is](https://codestats.net/)
-- [Similar A P Is](https://toggl.com/track/)
-- [Tools](https://github.com/geeknees/wakatime-mcp)
-- [Tools](https://github.com/geeknees/wakatime-mcp-rb)
-- [Tools](https://github.com/dpshde/wakatime-mcp)
-- [Tools](https://github.com/pipeworx-io/mcp-wakatime)
+- [Changelog](https://wakatime.com/changelog)
+- [Blog](https://wakatime.com/blog)
+- [Terms of service](https://wakatime.com/terms)
+- [Privacy policy](https://wakatime.com/privacy)
+- [GitHub](https://github.com/wakatime)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 47.6** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.4 |
+| Contract quality | 27.3 |
+| Contract governance | 27.3 |
+| Operational transparency | 21.1 |
+| Developer ergonomics | 51.2 |
+| Access clarity | 53.9 |
+
+**Agent readiness 33.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wakatime/](https://apis.io/providers/wakatime/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WakaTime: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/wakatime/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
