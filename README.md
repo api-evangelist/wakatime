@@ -118,13 +118,24 @@ Multi-step workflows that chain operations into a business task.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Wakatime Agentic Access](https://apis.io/agentic-access/wakatime/wakatime-agentic-access/)
+- [WakaTime Agentic Access](https://apis.io/agentic-access/wakatime/wakatime-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
+- [AllTimeSinceToday](https://apis.io/schemas/wakatime/wakatime-all-time-since-today/)
+- [Commit](https://apis.io/schemas/wakatime/wakatime-commit/)
+- [CustomRule](https://apis.io/schemas/wakatime/wakatime-custom-rule/)
+- [CustomRuleInput](https://apis.io/schemas/wakatime/wakatime-custom-rule-input/)
+- [DataDump](https://apis.io/schemas/wakatime/wakatime-data-dump/)
+- [Duration](https://apis.io/schemas/wakatime/wakatime-duration/)
+- [ExternalDuration](https://apis.io/schemas/wakatime/wakatime-external-duration/)
+- [ExternalDurationInput](https://apis.io/schemas/wakatime/wakatime-external-duration-input/)
+- [Goal](https://apis.io/schemas/wakatime/wakatime-goal/)
 - [Heartbeat](https://apis.io/schemas/wakatime/wakatime-heartbeat/)
+- [Project](https://apis.io/schemas/wakatime/wakatime-project/)
+- [Stats](https://apis.io/schemas/wakatime/wakatime-stats/)
 - [SummaryDay](https://apis.io/schemas/wakatime/wakatime-summary/)
 - [User](https://apis.io/schemas/wakatime/wakatime-user/)
 
@@ -132,7 +143,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Wakatime Heartbeat Structure](https://apis.io/json-structure/wakatime/wakatime-heartbeat-structure/)
+- [WakaTime Heartbeat Structure](https://apis.io/json-structure/wakatime/wakatime-heartbeat-structure/)
 
 #### JSON-LD (1)
 
@@ -150,10 +161,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Wakatime Create Heartbeat Example](https://apis.io/examples/wakatime/wakatime-create-heartbeat-example/)
-- [Wakatime Get Stats Last 7 Days Example](https://apis.io/examples/wakatime/wakatime-get-stats-last-7-days-example/)
-- [Wakatime List Leaders Example](https://apis.io/examples/wakatime/wakatime-list-leaders-example/)
-- [Wakatime List Summaries Example](https://apis.io/examples/wakatime/wakatime-list-summaries-example/)
+- [WakaTime Create Heartbeat Example](https://apis.io/examples/wakatime/wakatime-create-heartbeat-example/)
+- [WakaTime Get Stats Last 7 Days Example](https://apis.io/examples/wakatime/wakatime-get-stats-last-7-days-example/)
+- [WakaTime List Leaders Example](https://apis.io/examples/wakatime/wakatime-list-leaders-example/)
+- [WakaTime List Summaries Example](https://apis.io/examples/wakatime/wakatime-list-summaries-example/)
 
 #### Collections (22)
 
@@ -182,6 +193,32 @@ Postman and Open Collection request collections.
 - [WakaTime Commits Users API](https://apis.io/collections/wakatime/open-wakatime-users-api/)
 - [WakaTime API](https://apis.io/collections/wakatime/postman-wakatime-api-v1/)
 
+#### Overlays (21)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [WakaTime Commits Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-commits-api-phrasing-overlay/)
+- [WakaTime Custom Rules Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-custom-rules-api-phrasing-overlay/)
+- [WakaTime Data Dumps Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-data-dumps-api-phrasing-overlay/)
+- [WakaTime Durations Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-durations-api-phrasing-overlay/)
+- [WakaTime Editors Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-editors-api-phrasing-overlay/)
+- [WakaTime External Durations Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-external-durations-api-phrasing-overlay/)
+- [WakaTime Goals Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-goals-api-phrasing-overlay/)
+- [WakaTime Heartbeats Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-heartbeats-api-phrasing-overlay/)
+- [WakaTime Insights Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-insights-api-phrasing-overlay/)
+- [WakaTime Languages Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-languages-api-phrasing-overlay/)
+- [WakaTime Leaderboards Api Certification Overlay](https://apis.io/overlays/wakatime/wakatime-leaderboards-api-certification-overlay/)
+- [WakaTime Leaderboards Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-leaderboards-api-phrasing-overlay/)
+- [WakaTime Machines Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-machines-api-phrasing-overlay/)
+- [WakaTime Meta Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-meta-api-phrasing-overlay/)
+- [WakaTime Organizations Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-organizations-api-phrasing-overlay/)
+- [WakaTime Projects Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-projects-api-phrasing-overlay/)
+- [WakaTime Stats Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-stats-api-phrasing-overlay/)
+- [WakaTime Status Bar Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-status-bar-api-phrasing-overlay/)
+- [WakaTime Summaries Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-summaries-api-phrasing-overlay/)
+- [WakaTime User Agents Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-user-agents-api-phrasing-overlay/)
+- [WakaTime Users Api Phrasing Overlay](https://apis.io/overlays/wakatime/wakatime-users-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -193,34 +230,35 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Wakatime Authentication](https://apis.io/security/wakatime/wakatime-authentication/)
-- [Wakatime Domain Security](https://apis.io/security/wakatime/wakatime-domain-security/)
-- [Wakatime Trust Center](https://apis.io/security/wakatime/wakatime-trust-center/)
-- [Wakatime Vulnerability Disclosure](https://apis.io/security/wakatime/wakatime-vulnerability-disclosure/)
+- [WakaTime Authentication](https://apis.io/security/wakatime/wakatime-authentication/)
+- [WakaTime Domain Security](https://apis.io/security/wakatime/wakatime-domain-security/)
+- [WakaTime Trust Center](https://apis.io/security/wakatime/wakatime-trust-center/)
+- [WakaTime Vulnerability Disclosure](https://apis.io/security/wakatime/wakatime-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Wakatime Scopes](https://apis.io/scopes/wakatime/wakatime-scopes/)
+- [WakaTime Scopes](https://apis.io/scopes/wakatime/wakatime-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Wakatime Plans Pricing](https://apis.io/plans/wakatime/wakatime-plans-pricing/)
+- [WakaTime Plans Pricing](https://apis.io/plans/wakatime/wakatime-plans-pricing/)
+- [WakaTime Price Estimates](https://apis.io/plans/wakatime/wakatime-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Wakatime Rate Limits](https://apis.io/rate-limits/wakatime/wakatime-rate-limits/)
+- [WakaTime Rate Limits](https://apis.io/rate-limits/wakatime/wakatime-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Wakatime Finops](https://apis.io/finops/wakatime/wakatime-finops/)
+- [WakaTime Finops](https://apis.io/finops/wakatime/wakatime-finops/)
 
 ## Where to find this API
 
@@ -228,29 +266,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://wakatime.com)
 - [Documentation](https://wakatime.com/developers)
+- [Getting started](https://docs.toggl.com/quickstart-for-guests)
 - [API reference](https://wakatime.com/developers)
 - [Pricing](https://wakatime.com/pricing)
 - [Support](https://wakatime.com/help)
-- [Changelog](https://wakatime.com/changelog)
 - [Blog](https://wakatime.com/blog)
+- [Security](https://wakatime.com/report-a-vulnerability)
+- [Compliance](https://wakatime.com/legal/data-security)
 - [Terms of service](https://wakatime.com/terms)
 - [Privacy policy](https://wakatime.com/privacy)
 - [GitHub](https://github.com/wakatime)
+- [Status](https://status.wakatime.com)
 
 ## API Evangelist rating
 
-**Kin Score 47.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.6** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 27.3 |
+| Discoverability | 78.6 |
+| Contract quality | 28.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 21.1 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 51.2 |
-| Access clarity | 53.9 |
+| Access clarity | 93.6 |
 
-**Agent readiness 33.9** — agent-ready
+**Agent readiness 30.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -263,7 +304,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -275,6 +316,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
 
